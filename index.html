@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Lance Seljestad • Mechanical Engineer</title>
+  <style>
+    :root{--bg:#0b0f14;--card:#121822;--muted:#a5b4c3;--text:#e6edf3;--accent:#7cc7ff;--line:#233042}
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,Segoe UI,Roboto,Inter,Helvetica,Arial,sans-serif}
+    a{color:var(--accent);text-decoration:none}
+    a:hover{opacity:.9}
+    header{position:sticky;top:0;background:linear-gradient(180deg,#0b0f14 60%,rgba(11,15,20,0));backdrop-filter:saturate(120%) blur(6px);border-bottom:1px solid var(--line);z-index:50}
+    nav{max-width:1000px;margin:0 auto;display:flex;gap:16px;align-items:center;justify-content:space-between;padding:12px 20px}
+    nav .brand{font-weight:700;letter-spacing:.4px}
+    nav .links{display:flex;gap:16px}
+    .container{max-width:1000px;margin:0 auto;padding:28px 20px}
+    .hero{display:grid;grid-template-columns:1.2fr .8fr;gap:28px;align-items:center;padding:44px 0}
+    .pill{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);background:var(--card);padding:6px 10px;border-radius:999px;color:var(--muted);font-size:12px}
+    h1{font-size:36px;line-height:1.2;margin:10px 0 6px}
+    p.lead{color:var(--muted);font-size:15px;max-width:65ch}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px}
+    .grid{display:grid;gap:16px}
+    .grid.cols-3{grid-template-columns:repeat(3,1fr)}
+    .grid.cols-2{grid-template-columns:repeat(2,1fr)}
+    @media (max-width:900px){.hero{grid-template-columns:1fr}.grid.cols-3{grid-template-columns:1fr}.grid.cols-2{grid-template-columns:1fr}}
+    .tag{font-size:12px;color:var(--muted);border:1px solid var(--line);padding:2px 8px;border-radius:999px}
+    .row{display:flex;gap:10px;flex-wrap:wrap}
+    h2{font-size:22px;margin:18px 0 8px}
+    h3{font-size:16px;margin:0 0 6px}
+    .project .meta{font-size:13px;color:var(--muted)}
+    footer{border-top:1px solid var(--line);margin-top:28px}
+    .btn{display:inline-block;background:var(--accent);color:#0a0f14;padding:10px 14px;border-radius:10px;font-weight:600}
+    .btn.ghost{background:transparent;color:var(--accent);border:1px solid var(--accent)}
+    .sp{height:8px}
+    .thin{color:var(--muted)}
+    .avatar{aspect-ratio:4/3;background:#0f1520;border:1px dashed var(--line);border-radius:12px;display:grid;place-items:center;color:var(--muted)}
+    .list{margin:0;padding-left:18px}
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <div class="brand">Lance Seljestad</div>
+      <div class="links">
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+        <a href="#resume" class="btn ghost">Resume</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div>
+        <span class="pill">Mechanical Engineer • ME @ University of Utah</span>
+        <h1>Design • Prototyping • Testing</h1>
+        <p class="lead">I focus on mechanical design, linkage/transmission mechanisms, and thermal/fluids adjacent prototyping. I build quickly, test, and iterate—using SolidWorks, MATLAB/Arduino, 3D printing, and CNC/waterjet fabrication.</p>
+        <div class="row">
+          <a class="btn" href="#projects">See Projects</a>
+          <a class="btn ghost" href="#contact">Contact</a>
+        </div>
+      </div>
+      <div class="avatar">(project hero image placeholder)</div>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="grid cols-3">
+        <!-- Ultra Trikes -->
+        <article class="card project">
+          <h3>Ultra Trikes — Push–Pull Transmission & CG Optimization</h3>
+          <div class="meta thin">Summer 2025 • SolidWorks • 3D Printing • CNC/Waterjet</div>
+          <div class="sp"></div>
+          <p>Redesigned push–pull drive to expand gearing range from ~400% to <b>625%</b>. Achieved rear-wheel load target of <b>33%</b> and refined steering geometry for stability. Prototyped via 3D printing, transitioned to CNC/waterjet; hands-on assembly and testing.</p>
+          <div class="row">
+            <span class="tag">Linkage design</span>
+            <span class="tag">FEA (hand calcs)</span>
+            <span class="tag">DFM</span>
+          </div>
+        </article>
+
+        <!-- Cold Gas Thruster -->
+        <article class="card project">
+          <h3>Cold Gas Thruster — Aerospike Nozzle</h3>
+          <div class="meta thin">MATLAB • Arduino • Machining</div>
+          <div class="sp"></div>
+          <p>Built a cold-gas propulsion rig with aerospike nozzle. Integrated sensors and load cell to compute thrust and mass flow in real time; analyzed data in MATLAB; machined components on lathe & mill.</p>
+          <div class="row">
+            <span class="tag">Instrumentation</span>
+            <span class="tag">Data analysis</span>
+            <span class="tag">Manufacturing</span>
+          </div>
+        </article>
+
+        <!-- Stereo Vision -->
+        <article class="card project">
+          <h3>Stereo Vision Tracking (WIP)</h3>
+          <div class="meta thin">OpenCV • MATLAB • Calibration</div>
+          <div class="sp"></div>
+          <p>Developing a stereo camera system to estimate 3D position/velocity from 2D frames with calibration for accurate depth perception.</p>
+          <div class="row">
+            <span class="tag">Computer vision</span>
+            <span class="tag">State estimation</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <div class="grid cols-2">
+        <div class="card">
+          <h3>CAD & Analysis</h3>
+          <ul class="list">
+            <li>SolidWorks (CSWA)</li>
+            <li>Assemblies, DFM, tolerance analysis</li>
+            <li>Hand-calculated FEA & stress checks</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Prototyping & Fab</h3>
+          <ul class="list">
+            <li>FDM 3D printing; resin as needed</li>
+            <li>CNC machining, waterjet; manual lathe & mill</li>
+            <li>Test planning, instrumentation (load cells, pressure transducers)</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Software</h3>
+          <ul class="list">
+            <li>MATLAB, Arduino</li>
+            <li>Python (learning)</li>
+            <li>Microsoft Office</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Focus Areas</h3>
+          <ul class="list">
+            <li>Mechanical transmissions & linkages</li>
+            <li>Vehicle CG & handling</li>
+            <li>Thermal/fluids prototyping</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience">
+      <h2>Experience</h2>
+      <div class="card">
+        <h3>Mechanical Design Engineering Intern — Ultra Trikes (Summer 2025)</h3>
+        <ul class="list">
+          <li>Expanded gearing range to 625% via push–pull transmission redesign.</li>
+          <li>Achieved 33% rear load target; improved steering stability.</li>
+          <li>Rapid prototyping (3D print → CNC/waterjet); hands-on assembly/testing.</li>
+        </ul>
+        <h3>Vivint Smart Home (2015–2023)</h3>
+        <ul class="list">
+          <li>Inside Sales; Install Office Manager; Smart Home Technician.</li>
+          <li>Led teams, trained technicians, managed installs and service.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="resume">
+      <h2>Resume</h2>
+      <div class="card">
+        <p class="thin">Link your PDF here (Google Drive or GitHub releases). Replace the <em>#</em> below.</p>
+        <a class="btn" href="#" target="_blank" rel="noreferrer">Download Resume (PDF)</a>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <div class="card">
+        <p>Email: <a href="mailto:U1149449@utah.edu">U1149449@utah.edu</a></p>
+        <p>GitHub: <a href="https://github.com/" target="_blank" rel="noreferrer">github.com/</a></p>
+        <p>LinkedIn: <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">linkedin.com/</a></p>
+      </div>
+    </section>
+
+    <footer class="container thin">© <span id="y"></span> Lance Seljestad • Built with vanilla HTML/CSS</footer>
+  </main>
+
+  <script>document.getElementById('y').textContent=new Date().getFullYear()</script>
+</body>
+</html>
